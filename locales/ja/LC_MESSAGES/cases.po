@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: foamlib\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-04 00:05+0000\n"
+"POT-Creation-Date: 2026-12-04 11:59+0000\n"
 "PO-Revision-Date: 2025-10-12 05:41+0000\n"
 "Language-Team: Japanese (https://app.transifex.com/tkoyama010/teams/299639/ja/)\n"
 "MIME-Version: 1.0\n"
@@ -71,8 +71,10 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/foamlib/_cases/base.pydocstring
+#: of foamlib.FoamCaseBase.Subdomain.name:1
+#: ../../../../../../../opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/foamlib/_cases/base.pydocstring
 #: of foamlib.FoamCaseBase.name:1
-msgid "The name of the case."
+msgid "The name of the case or subdomain (the name of its directory)."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/foamlib/_cases/base.pydocstring
@@ -116,36 +118,63 @@ msgid "The application name as set in the controlDict file."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/foamlib/_cases/base.pydocstring
-#: of foamlib._cases.base.FoamCaseBase.file:1
-msgid "Return a :class:`FoamFile` object for the given path in the case."
+#: of foamlib.FoamCaseBase.subdomains:1
+msgid ""
+"The subdomains of a decomposed case (its ``processorN`` directories), sorted"
+" by number."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/foamlib/_cases/base.pydocstring
-#: of foamlib._cases.base.FoamCaseBase.__getitem__:1
+#: of foamlib.FoamCaseBase.subdomains:3
+msgid ""
+"Each subdomain has its own time directories, e.g. "
+"``case.subdomains[0][-1][\"U\"]`` is the field ``U`` at the latest time of "
+"the first subdomain (``processor0``). Empty if the case has not been "
+"decomposed (or was decomposed in the collated format)."
+msgstr ""
+
+#: ../../foamlib/docs/cases.rst:0
+msgid "Raises"
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/foamlib/_cases/base.pydocstring
+#: of foamlib.FoamCaseBase.subdomains:8
+msgid ""
+"If the subdomains are not numbered consecutively from zero (i.e. some "
+"``processorN`` directories are missing)."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/foamlib/_cases/base.pydocstring
+#: of foamlib._cases.base._FoamCaseLike.file:1
+msgid ""
+"Return a :class:`FoamFile` object for the given path in the case or "
+"subdomain."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/foamlib/_cases/base.pydocstring
+#: of foamlib._cases.base._FoamCaseLike.__getitem__:1
 msgid ""
 "Return the time directory at the given index (``int``), indices (``slice``),"
 " name (``str``), or time (``float``)."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/foamlib/_cases/base.pydocstring
-#: of foamlib._cases.base.FoamCaseBase.__iter__:1
-msgid "Return an iterator over the time directories in the case."
+#: of foamlib._cases.base._FoamCaseLike.__iter__:1
+msgid "Return an iterator over the time directories."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/foamlib/_cases/base.pydocstring
-#: of foamlib._cases.base.FoamCaseBase.__contains__:1
-msgid ""
-"Return ``True`` if the given time directory, name, or time exists in the "
-"case."
+#: of foamlib._cases.base._FoamCaseLike.__contains__:1
+msgid "Return ``True`` if the given time directory, name, or time exists."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/foamlib/_cases/base.pydocstring
-#: of foamlib._cases.base.FoamCaseBase.__len__:1
-msgid "Return the number of time directories in the case."
+#: of foamlib._cases.base._FoamCaseLike.__len__:1
+msgid "Return the number of time directories."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/foamlib/_cases/base.pydocstring
-#: of foamlib._cases.base.FoamCaseBase.__delitem__:1
+#: of foamlib._cases.base._FoamCaseLike.__delitem__:1
 msgid ""
 "Delete the time directory at the given index (``int``), name (``str``), or "
 "time (``float``)."
@@ -153,7 +182,7 @@ msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/foamlib/_cases/base.pydocstring
 #: of foamlib._cases.base.FoamCaseBase.TimeDirectory:1
-msgid "A time directory in an OpenFOAM case."
+msgid "A time directory in an OpenFOAM case or subdomain."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/foamlib/_cases/base.pydocstring
@@ -181,30 +210,43 @@ msgid "The time that corresponds to this directory, as a float."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/foamlib/_cases/base.pydocstring
-#: of foamlib._cases.base.FoamCaseBase.TimeDirectory.__getitem__:1
+#: of foamlib._cases.base._FoamCaseLike.TimeDirectory.__getitem__:1
 msgid "Return the field file with the given name in this time directory."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/foamlib/_cases/base.pydocstring
-#: of foamlib._cases.base.FoamCaseBase.TimeDirectory.__iter__:1
+#: of foamlib._cases.base._FoamCaseLike.TimeDirectory.__iter__:1
 msgid "Return an iterator over the field files in this time directory."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/foamlib/_cases/base.pydocstring
-#: of foamlib._cases.base.FoamCaseBase.TimeDirectory.__contains__:1
+#: of foamlib._cases.base._FoamCaseLike.TimeDirectory.__contains__:1
 msgid ""
 "Return ``True`` if the given field file or name exists in this time "
 "directory."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/foamlib/_cases/base.pydocstring
-#: of foamlib._cases.base.FoamCaseBase.TimeDirectory.__len__:1
+#: of foamlib._cases.base._FoamCaseLike.TimeDirectory.__len__:1
 msgid "Return the number of field files in this time directory."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/foamlib/_cases/base.pydocstring
-#: of foamlib._cases.base.FoamCaseBase.TimeDirectory.__delitem__:1
+#: of foamlib._cases.base._FoamCaseLike.TimeDirectory.__delitem__:1
 msgid "Delete the field file with the given name in this time directory."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/foamlib/_cases/base.pydocstring
+#: of foamlib._cases.base.FoamCaseBase.Subdomain:1
+msgid ""
+"A subdomain of a decomposed OpenFOAM case (a ``processorN`` directory)."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/foamlib/_cases/base.pydocstring
+#: of foamlib._cases.base.FoamCaseBase.Subdomain:3
+msgid ""
+"Returned by :attr:`FoamCaseBase.subdomains`. Access its time directories as "
+"a sequence, e.g. ``subdomain[-1][\"U\"]``."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/foamlib/_cases/sync.pydocstring
@@ -747,6 +789,6 @@ msgid ""
 "available."
 msgstr ""
 
-#: ../../foamlib/docs/cases.rst:51
+#: ../../foamlib/docs/cases.rst:64
 msgid "Exceptions"
 msgstr ""

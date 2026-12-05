@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: foamlib\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 11:59+0000\n"
+"POT-Creation-Date: 2026-12-05 05:08+0000\n"
 "PO-Revision-Date: 2025-10-12 05:41+0000\n"
 "Language-Team: Japanese (https://app.transifex.com/tkoyama010/teams/299639/ja/)\n"
 "MIME-Version: 1.0\n"
@@ -131,17 +131,6 @@ msgid ""
 "``case.subdomains[0][-1][\"U\"]`` is the field ``U`` at the latest time of "
 "the first subdomain (``processor0``). Empty if the case has not been "
 "decomposed (or was decomposed in the collated format)."
-msgstr ""
-
-#: ../../foamlib/docs/cases.rst:0
-msgid "Raises"
-msgstr ""
-
-#: ../../../../../../../opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/foamlib/_cases/base.pydocstring
-#: of foamlib.FoamCaseBase.subdomains:8
-msgid ""
-"If the subdomains are not numbered consecutively from zero (i.e. some "
-"``processorN`` directories are missing)."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/foamlib/_cases/base.pydocstring
